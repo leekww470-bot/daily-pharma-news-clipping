@@ -1,0 +1,6 @@
+# 뉴스 클리핑 관련 파일만 올리고, 나머지 발표자료는 올리지 않음
+/*
+!/.gitignore
+!/README.md
+!/daily-pharma-news-clipping/
+!/뉴스클리핑/
